@@ -49,6 +49,9 @@ export const dailyProjects: DailyProject[] = [
  {day:28,title:'Tiny Diffusion',summary:'A from-scratch diffusion model, the algorithm behind image generators, in 2D. Thousands of points start as random noise and flow over 100 steps into a spiral, a heart or two moons. Draw your own shape and it learns to generate it in about ten seconds.',image:'/images/day-028-tiny-diffusion.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion'}
 ];
 
+// Every day uses one consistent 16:10 cover (public/images/covers), so the series looks the same everywhere.
+for(const project of dailyProjects)project.image=`/images/covers/day-${String(project.day).padStart(3,'0')}.jpg`;
+
 // The series: 30 projects, one a day. After Day 30, one bigger project built a little every day.
 export const SERIES_LENGTH = 30;
 
