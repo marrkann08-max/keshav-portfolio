@@ -10,6 +10,7 @@ import './compact-layout.css';
 import './portfolio-editorial.css';
 import './unified-hero-links.css';
 import './discovery-labs.css';
+import './series-explorer.css';
 
 const root=document.getElementById('root')!;
 if(root.hasChildNodes())hydrateRoot(root,<App/>);

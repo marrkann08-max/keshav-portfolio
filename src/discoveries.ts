@@ -3,7 +3,7 @@ import {useEffect,useSyncExternalStore} from 'react';
 export const discoveries={
  research:{name:'Researcher',hint:'Look toward the observatory.'},
  projects:{name:'Builder',hint:'Find where the experiments live.'},
- trail:{name:'Archivist',hint:'Follow the hundred-day trail.'},
+ trail:{name:'Archivist',hint:'Follow the project trail.'},
  commons:{name:'Community',hint:'Visit the place people gather.'},
  'traffic-found':{name:'Signal found',hint:'A small traffic signal is blinking in the arcade.'},
  'traffic-solved':{name:'Route finder',hint:'Find the fastest route when traffic changes.'},

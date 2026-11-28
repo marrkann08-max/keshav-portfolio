@@ -1,0 +1,55 @@
+/* The 30-project series: featured row, topic filter, grid + live preview, and what comes next. */
+#kb-world #kb-flat .series-section p{max-width:520px}
+
+#kb-world #kb-flat .series-featured{margin:30px 0 8px}
+#kb-world #kb-flat .featured-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+#kb-world #kb-flat .featured-grid button{display:flex;flex-direction:column;gap:6px;text-align:left;padding:0 0 14px;background:#2a352d;border:1px solid #3b4a3f;border-radius:3px;color:#dce8d1;cursor:pointer;overflow:hidden;transition:transform .18s ease,border-color .18s ease}
+#kb-world #kb-flat .featured-grid button:hover,#kb-world #kb-flat .featured-grid button:focus-visible{transform:translateY(-3px);border-color:#ff784b}
+#kb-world #kb-flat .featured-grid img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#121715;margin-bottom:6px}
+#kb-world #kb-flat .featured-grid small,#kb-world #kb-flat .featured-grid strong,#kb-world #kb-flat .featured-grid span{padding:0 14px}
+#kb-world #kb-flat .featured-grid small{font:10px monospace;color:#ff946a;letter-spacing:.5px}
+#kb-world #kb-flat .featured-grid strong{font:400 19px/1.15 Arial,sans-serif;letter-spacing:-.3px}
+#kb-world #kb-flat .featured-grid span{font-size:12.5px;line-height:1.5;color:#b7c6b0}
+
+#kb-world #kb-flat .series-tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 4px}
+#kb-world #kb-flat .series-tags button{font:11px monospace;padding:8px 12px;border-radius:999px;background:transparent;color:#cfdcc8;border:1px solid #4a5a4e;cursor:pointer}
+#kb-world #kb-flat .series-tags button small{color:#8fa287;margin-left:4px}
+#kb-world #kb-flat .series-tags button:hover{border-color:#a9bba0}
+#kb-world #kb-flat .series-tags button[aria-pressed=true]{background:#ff784b;border-color:#ff784b;color:#202a22}
+#kb-world #kb-flat .series-tags button[aria-pressed=true] small{color:#3b2a20}
+
+#kb-world #kb-flat .series-explorer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start;margin:18px 0 10px}
+#kb-world #kb-flat .series-explorer .series-grid{grid-template-columns:repeat(6,1fr);gap:8px;margin:0}
+#kb-world #kb-flat .series-explorer .series-grid button{min-height:58px;font:12px monospace;cursor:pointer;transition:opacity .2s ease,transform .15s ease}
+#kb-world #kb-flat .series-explorer .series-grid button.reached:hover{transform:scale(1.06)}
+#kb-world #kb-flat .series-explorer .series-grid button.dimmed{opacity:.22}
+#kb-world #kb-flat .series-explorer .series-grid button:disabled{border:1px dashed #4a5a4e;background:transparent}
+
+#kb-world #kb-flat .series-preview{display:grid;grid-template-rows:auto 1fr;background:#1b241e;border:1px solid #3b4a3f;border-radius:3px;overflow:hidden;min-height:100%}
+#kb-world #kb-flat .preview-media{aspect-ratio:16/9;background:#0e1310;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#kb-world #kb-flat .preview-media img{width:100%;height:100%;object-fit:contain}
+#kb-world #kb-flat .preview-media span{font:400 28px Arial,sans-serif;color:#dce8d1;letter-spacing:-1px}
+#kb-world #kb-flat .preview-copy{padding:16px 18px 18px}
+#kb-world #kb-flat .preview-copy small{font:10px monospace;color:#ff946a;letter-spacing:.4px}
+#kb-world #kb-flat .preview-copy h3{font:400 24px/1.1 Arial,sans-serif;color:#eae8de;margin:8px 0;letter-spacing:-.5px}
+#kb-world #kb-flat .preview-copy p{font-size:13px;line-height:1.55;color:#b7c6b0;margin:0 0 12px}
+#kb-world #kb-flat .preview-copy button{font:11px monospace;padding:8px 0;background:transparent;color:#e2efda;border:0;border-bottom:1px solid #76886c;cursor:pointer}
+
+#kb-world #kb-flat .series-next{margin:22px 0 28px;padding:18px 20px;border-left:3px solid #ff784b;background:#28332b}
+#kb-world #kb-flat .series-next p{margin:8px 0 0;font-size:14px;color:#dce8d1;max-width:none}
+#kb-world #kb-flat .series-next a{color:#ff946a}
+
+#kb-world #kb-flat .case-dialog .daily-image{object-fit:contain;background:#0e1310}
+
+@media(max-width:900px){
+ #kb-world #kb-flat .featured-grid{grid-template-columns:repeat(2,1fr)}
+ #kb-world #kb-flat .series-explorer{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+ #kb-world #kb-flat .featured-grid{grid-template-columns:1fr}
+ #kb-world #kb-flat .series-explorer .series-grid{grid-template-columns:repeat(6,1fr);gap:6px}
+ #kb-world #kb-flat .series-explorer .series-grid button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ #kb-world #kb-flat .featured-grid button,#kb-world #kb-flat .series-explorer .series-grid button{transition:none}
+}

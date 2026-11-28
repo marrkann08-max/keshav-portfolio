@@ -2,7 +2,7 @@
 
 [**keshavmarkan.com**](https://keshavmarkan.com)
 
-My portfolio has two views: a regular page for experience and projects, and a Three.js campus you can explore. It also hosts my 100 Days, 100 Projects series.
+My portfolio has two views: a regular page for experience and projects, and a Three.js campus you can explore. It also hosts my 30 Days, 30 Projects series.
 
 ## Features
 

@@ -10,7 +10,8 @@ await build({entryPoints:['src/prerender.tsx'],outfile:output,bundle:true,platfo
 const {render}=await import(pathToFileURL(output).href);
 const markup=render();
 assert(markup.includes('Experience'));
-assert(markup.includes('100-day project journey'));
+assert(markup.includes('-project series'));
+assert(markup.includes('START HERE'));
 assert(markup.includes('Conestoga College'));
 const template=await readFile('dist/index.html','utf8');
 assert(template.includes('<div id="root"></div>'));

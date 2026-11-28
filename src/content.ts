@@ -49,6 +49,37 @@ export const dailyProjects: DailyProject[] = [
  {day:28,title:'Tiny Diffusion',summary:'A from-scratch diffusion model, the algorithm behind image generators, in 2D. Thousands of points start as random noise and flow over 100 steps into a spiral, a heart or two moons. Draw your own shape and it learns to generate it in about ten seconds.',image:'/images/day-028-tiny-diffusion.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion'}
 ];
 
+// The series: 30 projects, one a day. After Day 30, one bigger project built a little every day.
+export const SERIES_LENGTH = 30;
+
+// Set this once the ongoing project starts, e.g. {title:'…', summary:'…', link:'https://…'}.
+export const nowBuilding: {title:string;summary:string;link?:string}|null = null;
+
+export const TAGS = ['Computer vision','Learning agents','Evolution','Generative','Audio & language','Simulation','Data & privacy','Web & 3D'] as const;
+export type Tag = typeof TAGS[number];
+export const projectTags: Record<number,Tag[]> = {
+ 1:['Simulation'],2:['Web & 3D'],3:['Computer vision'],4:['Simulation'],5:['Evolution','Learning agents'],6:['Computer vision','Web & 3D'],
+ 7:['Evolution','Simulation'],8:['Data & privacy'],9:['Computer vision','Audio & language','Data & privacy'],10:['Simulation'],
+ 11:['Simulation','Evolution','Computer vision'],12:['Generative'],13:['Audio & language'],14:['Learning agents'],15:['Evolution','Learning agents'],
+ 16:['Computer vision'],17:['Learning agents'],18:['Audio & language','Generative'],19:['Computer vision','Learning agents'],20:['Computer vision'],
+ 21:['Evolution','Simulation'],22:['Data & privacy','Computer vision'],23:['Evolution','Simulation'],24:['Simulation'],25:['Computer vision','Generative'],
+ 26:['Computer vision','Data & privacy'],27:['Computer vision'],28:['Generative']
+};
+
+// Short looping animations for the projects that move.
+export const projectLoops: Record<number,string> = {
+ 10:'/images/loops/day-010.webp',11:'/images/loops/day-011.webp',14:'/images/loops/day-014.webp',15:'/images/loops/day-015.webp',
+ 21:'/images/loops/day-021.webp',23:'/images/loops/day-023.webp',24:'/images/loops/day-024.webp',28:'/images/loops/day-028.webp'
+};
+
+// Start here: four projects with the result that matters most.
+export const featured: {day:number;result:string}[] = [
+ {day:9,result:'A digital-human companion for dementia care: face tracking, speech, a guideline-following conversation model and a live 3D avatar.'},
+ {day:8,result:'Four city districts train one traffic model without sharing data, within 2.8% of pooling it all.'},
+ {day:24,result:'An optimiser rediscovered the famous three-body figure-eight orbit from random starts.'},
+ {day:27,result:'Photo to solved sudoku; the puzzle’s own rules fix misread digits. 88% solved in unseen fonts.'}
+];
+
 export type StoryKey = keyof typeof stories;
 export type ChapterKey = keyof typeof chapters;
 // Published progress is independent of the automatically advancing calendar day.
