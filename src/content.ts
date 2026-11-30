@@ -46,7 +46,9 @@ export const dailyProjects: DailyProject[] = [
  {day:25,title:'Voronoi Glass',summary:'Any photo becomes a stained-glass window. Weighted Lloyd relaxation, which is k-means on pixel positions, arranges the pieces and packs small ones into the detail. Measured honestly: rounder pieces look more like real glass but fit the picture slightly worse.',image:'/images/day-025-voronoi-glass.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/025-voronoi-glass'},
  {day:26,title:'Anomaly Watch',summary:'A camera watcher that learns what normal looks like and flags what it can’t explain. From-scratch PCA learns flickering light, drifting daylight and a lamp switching on, then catches a person standing still with no false alarms, where frame differencing and background subtraction miss them.',image:'/images/day-026-anomaly-watch.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/026-anomaly-watch'},
  {day:27,title:'Sudoku Lens',summary:'Photograph a sudoku and it reads it, solves it and writes the answers back onto the photo in perspective. OpenCV finds and straightens the grid, a digit reader trained only on rendered fonts reads the cells, and sudoku’s own rules repair misreads. Up to 88% of photos solved, in fonts it never trained on.',image:'/images/day-027-sudoku-lens.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/027-sudoku-lens'},
- {day:28,title:'Tiny Diffusion',summary:'A from-scratch diffusion model, the algorithm behind image generators, in 2D. Thousands of points start as random noise and flow over 100 steps into a spiral, a heart or two moons. Draw your own shape and it learns to generate it in about ten seconds. Predicting v instead of the noise is the first fix that helps the hardest shape, and a 20-step fast mode runs 5× quicker.',image:'/images/day-028-tiny-diffusion.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion'}
+ {day:28,title:'Tiny Diffusion',summary:'A from-scratch diffusion model, the algorithm behind image generators, in 2D. Thousands of points start as random noise and flow over 100 steps into a spiral, a heart or two moons. Draw your own shape and it learns to generate it in about ten seconds. Predicting v instead of the noise is the first fix that helps the hardest shape, and a 20-step fast mode runs 5× quicker.',image:'/images/day-028-tiny-diffusion.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion'},
+ {day:29,title:'Four Zero',summary:'Connect Four that teaches itself, AlphaZero style. A small neural network guides a tree search, plays itself, and learns from every game. From an untrained start it rises to beat a win-or-block player 69% of the time in six generations, then drifts, which is exactly why AlphaGo Zero added a gate. Play against any generation and watch what it is thinking.',image:'/images/day-029-four-zero.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/029-four-zero'},
+ {day:30,title:'Word Atlas',summary:'word2vec from scratch, trained on 17 million words of Wikipedia. It puts Beethoven next to Brahms and Mozart and solves france : paris = japan : tokyo with no one telling it what a composer or a capital is. Up against plain word counting, counting wins on little data and the two tie on all of it. Type a word to see its neighbourhood as a map.',image:'/images/day-030-word-atlas.jpg',code:'https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/030-word-atlas'}
 ];
 
 // Every day uses one consistent 16:10 cover (public/images/covers), so the series looks the same everywhere.
@@ -66,13 +68,13 @@ export const projectTags: Record<number,Tag[]> = {
  11:['Simulation','Evolution','Computer vision'],12:['Generative'],13:['Audio & language'],14:['Learning agents'],15:['Evolution','Learning agents'],
  16:['Computer vision'],17:['Learning agents'],18:['Audio & language','Generative'],19:['Computer vision','Learning agents'],20:['Computer vision'],
  21:['Evolution','Simulation'],22:['Data & privacy','Computer vision'],23:['Evolution','Simulation'],24:['Simulation'],25:['Computer vision','Generative'],
- 26:['Computer vision','Data & privacy'],27:['Computer vision'],28:['Generative']
+ 26:['Computer vision','Data & privacy'],27:['Computer vision'],28:['Generative'],29:['Learning agents'],30:['Audio & language']
 };
 
 // Short looping animations for the projects that move.
 export const projectLoops: Record<number,string> = {
  10:'/images/loops/day-010.webp',11:'/images/loops/day-011.webp',14:'/images/loops/day-014.webp',15:'/images/loops/day-015.webp',
- 21:'/images/loops/day-021.webp',23:'/images/loops/day-023.webp',24:'/images/loops/day-024.webp',28:'/images/loops/day-028.webp'
+ 21:'/images/loops/day-021.webp',23:'/images/loops/day-023.webp',24:'/images/loops/day-024.webp',28:'/images/loops/day-028.webp',29:'/images/loops/day-029.webp'
 };
 
 // Start here: four projects with the result that matters most.
